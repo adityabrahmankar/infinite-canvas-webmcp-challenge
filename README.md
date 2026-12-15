@@ -84,7 +84,7 @@ pnpm deploy
 
 The Cloudflare Worker name is `webmcp-challenge`. Do not use the private/current project or its Worker for judging.
 
-Live demo: <https://webmcp-challenge.adityabrahmankar9.workers.dev/>
+Live demo: <https://webmcp-challenge.aadityab.workers.dev/>
 
 ## License
 

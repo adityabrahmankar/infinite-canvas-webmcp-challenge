@@ -52,7 +52,7 @@ The optional agent loop is in `src/agent.ts` and `src/agent-protocol.ts`. `worke
 
 Open the live URL in ChatGPT's in-app browser or Google Chrome with WebMCP enabled:
 
-`https://webmcp-challenge.adityabrahmankar9.workers.dev/`
+`https://webmcp-challenge.aadityab.workers.dev/`
 
 1. Open **Agents** and confirm the footer reads **WebMCP ready · 22**.
 2. Use the prompt below or ask the agent to inspect the current canvas with `inspect_canvas` and `get_design_tree`.
@@ -69,7 +69,7 @@ For local development, run `pnpm install`, `pnpm dev -- --port 3458`, and `pnpm 
 
 ## Public Demo Link
 
-https://webmcp-challenge.adityabrahmankar9.workers.dev/
+https://webmcp-challenge.aadityab.workers.dev/
 
 ## Public Repository Link
 
@@ -120,7 +120,7 @@ These values are from the live **The WebMCP Challenge** submission requirements 
 - **Submitter Type:** `Individual`
 - **Country of residence:** `India`
 - **App Status:** `New`
-- **Live URL:** `https://webmcp-challenge.adityabrahmankar9.workers.dev/`
+- **Live URL:** `https://webmcp-challenge.aadityab.workers.dev/`
 - **Testing instructions:** Use ChatGPT's in-app browser or Chrome with WebMCP enabled. No login. Confirm **WebMCP ready · 22**. Follow the numbered test flow above. The deployed Agents tab may consume one of the five visitor requests per prompt.
 - **Public code repo:** `https://github.com/adityabrahmankar/infinite-canvas-webmcp-challenge` (visibility verified public; push the prepared local checkout before submission)
 - **Agents/clients tested:** ChatGPT's in-app browser (live WebMCP surface), Google Chrome with WebMCP enabled, and the repository's in-page `document.modelContext` polyfill tests.
